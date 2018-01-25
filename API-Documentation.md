@@ -16,7 +16,7 @@ Provide a JSON representation of the shorty you want to create
 
 ```json
 {
-    "fullUrl": "<string>",
+    "fullUrl": "<string>"
 }
 ```
 Note that the `fullUrl` field should contain a valid URL.
@@ -25,8 +25,7 @@ Note that the `fullUrl` field should contain a valid URL.
 
 ```json
 {
-    "fullUrl": "http://www.google.com/",
-    "shortIdentifier": "iamcustom"
+    "fullUrl": "http://www.google.com/"
 }
 ```
 
