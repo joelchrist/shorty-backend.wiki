@@ -10,6 +10,18 @@ There are currently two ways of creating a shorty, either with a randomly genera
 
 **Permissions required** : None
 
+**Data constraints**
+
+Provide a JSON representation of the shorty you want to create
+
+```json
+{
+    "fullUrl": "<string>",
+}
+```
+Note that the `fullUrl` field should contain a valid URL.
+
+
 ### Success Response
 
 **Code** : `200 OK`
