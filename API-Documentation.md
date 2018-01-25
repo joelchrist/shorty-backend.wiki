@@ -21,6 +21,14 @@ Provide a JSON representation of the shorty you want to create
 ```
 Note that the `fullUrl` field should contain a valid URL.
 
+**Data example**
+
+```json
+{
+    "fullUrl": "http://www.google.com/",
+    "shortIdentifier": "iamcustom"
+}
+```
 
 ### Success Response
 
