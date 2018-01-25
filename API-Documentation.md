@@ -1,9 +1,7 @@
-# Shorty API Documentation
-
-## Creating shorties
+# Creating shorties
 There are currently two ways of creating a shorty, either with a randomly generated unique identifier, or with a custom one you can choose yourself.
 
-### Random Identifier
+## Random Identifier
 **URL** : `/shorties/`
 
 **Method** : `POST`
@@ -12,7 +10,7 @@ There are currently two ways of creating a shorty, either with a randomly genera
 
 **Permissions required** : None
 
-#### Success Response
+### Success Response
 
 **Code** : `200 OK`
 
@@ -27,7 +25,7 @@ Returns a JSON representation of a shorty object.
 }
 ```
 
-### Custom Identifier
+## Custom Identifier
 **URL** : `/shorties/custom/`
 
 **Method** : `POST`
@@ -57,7 +55,7 @@ Note that the `fullUrl` field should contain a valid URL.
 }
 ```
 
-#### Success Response
+### Success Response
 
 **Condition** : If everything is OK and a shorty with the same `shortIdentifier` didn't exist.
 
@@ -72,7 +70,7 @@ Note that the `fullUrl` field should contain a valid URL.
 }
 ```
 
-#### Error Responses
+### Error Responses
 
 **Condition** : If a a shorty with the same `shortIdentifier` already exists.
 
@@ -90,7 +88,7 @@ Note that the `fullUrl` field should contain a valid URL.
 }
 ```
 
-##### Or
+#### Or
 
 **Condition** : If fields in the request are missing or invalid
 
